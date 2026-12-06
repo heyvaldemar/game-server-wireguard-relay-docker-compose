@@ -135,7 +135,10 @@ fi
 echo
 echo "=== the local door answers on the LAN, and only there"
 sleep 2
-if curl -fsS --max-time 8 http://127.0.0.1:25565/ 2>/dev/null | grep -q alive; then
+# Read the answer first, then look in it: grep -q in a pipeline can end the
+# pipe early, and under pipefail the exit code is then a race (ShellCheck SC2337).
+door=$(curl -fsS --max-time 8 http://127.0.0.1:25565/ 2>/dev/null || true)
+if grep -q alive <<<"$door"; then
   ok "a player on the LAN reaches the server directly"
 else
   bad "the local door did not answer"

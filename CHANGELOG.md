@@ -7,6 +7,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Fixed
+
+- **CI no longer fails on a ShellCheck rule that arrived with `:stable`.** ShellCheck's SC2337 flags a `grep -q` at the end of a pipe under `pipefail`, where the exit code is a race. The relay isolation test had one; it now reads the answer first and looks in it. Until this, the lint job was red on every push, which made the pin-refresh check read the new image as broken and revert it each night, so the pin never held.
+
 ### Security
 
 - **`itzg/minecraft-server:java25` was rebuilt upstream**; the pin moved from `sha256:d924139adbd5…` to `sha256:34d096decd5a…`. Same version, same tag, a rebuilt base image — the usual shape of a security fix in a base layer.
