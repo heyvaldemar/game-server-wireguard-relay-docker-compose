@@ -7,9 +7,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
-### Security
-
-- **`itzg/minecraft-server:java25` was rebuilt upstream**; the pin moved from `sha256:d924139adbd5…` to `sha256:34d096decd5a…`. Same version, same tag, a rebuilt base image — the usual shape of a security fix in a base layer.
+_(no unreleased changes yet)_
 
 ## [1.3.47] - 2026-12-02
 
