@@ -9,7 +9,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Fixed
 
-- **CI no longer fails on a ShellCheck rule that arrived with `:stable`.** ShellCheck's SC2337 flags a `grep -q` at the end of a pipe under `pipefail`, where the exit code is a race. The relay isolation test had one; it now reads the answer first and looks in it. Until this, the lint job was red on every push, which made the pin-refresh check read the new image as broken and revert it each night, so the pin never held.
+- **CI no longer fails on a ShellCheck rule that arrived with `:stable`.** ShellCheck's SC2337 flags a `grep -q` at the end of a pipe under `pipefail`, where the exit code is a race. The relay isolation test had one; it now reads the answer first and looks in it. Until this, the lint job was red on every push, which made the pin-refresh check read the new image as broken and revert it each night, so the pin never held. The lint job now runs ShellCheck 0.12.0 pinned by digest instead of `:stable`, so a new ShellCheck arrives as a refresh on a branch and not as a red main.
 
 ### Security
 
