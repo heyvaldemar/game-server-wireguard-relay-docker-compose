@@ -7,6 +7,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+_(no unreleased changes yet)_
+
+## [1.3.49] - 2026-12-10
+
 ### Security
 
 - **`itzg/minecraft-server:java25` was rebuilt upstream**; the pin moved from `sha256:b660e538bf8b…` to `sha256:5942d0405e80…`. Same version, same tag, a rebuilt base image — the usual shape of a security fix in a base layer.
@@ -411,7 +415,8 @@ not be started on a runner, because the sidecar needs a peer on a
   inside and outside, on host networking hanging Source engine servers, and on
   why every container has a memory ceiling.
 
-[Unreleased]: https://github.com/heyvaldemar/game-server-wireguard-relay-docker-compose/compare/v1.3.48...HEAD
+[Unreleased]: https://github.com/heyvaldemar/game-server-wireguard-relay-docker-compose/compare/v1.3.49...HEAD
+[1.3.49]: https://github.com/heyvaldemar/game-server-wireguard-relay-docker-compose/compare/v1.3.48...v1.3.49
 [1.3.48]: https://github.com/heyvaldemar/game-server-wireguard-relay-docker-compose/compare/v1.3.47...v1.3.48
 [1.3.47]: https://github.com/heyvaldemar/game-server-wireguard-relay-docker-compose/compare/v1.3.46...v1.3.47
 [1.3.46]: https://github.com/heyvaldemar/game-server-wireguard-relay-docker-compose/compare/v1.3.45...v1.3.46
